@@ -44,7 +44,8 @@ The goal of this project is to understand the key factors—such as location, ho
    git clone [https://github.com/your-username/california-housing.git](https://github.com/your-username/california-housing.git)
 
 2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
 
-  ```bash pip install -r requirements.txt
 
 Developed by Antonio Albaladejo Soriano - [LinkedIn](https://www.linkedin.com/in/antonio-albaladejo-soriano-3133211b7/)
